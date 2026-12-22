@@ -87,7 +87,7 @@ F80, F82, F85, the i3 (I01) and the MINI F56. Yours isn't in the list? If it has
 
 You only need one for wireless. With a cable, skip this section.
 
-### ✅ These four work
+### ✅ These five work
 
 | Adapter | USB ID | |
 |---|---|---|
@@ -95,15 +95,16 @@ You only need one for wireless. With a cable, skip this section.
 | **TP-Link Archer T3U Nano** (AC1300) | `2357:012e` | Fast, tiny |
 | **Mercusys MA30N** (AC1300 Nano) | `2c4e:010a` | Fast, tiny |
 | **TP-Link Archer T2U Nano** (AC600) | `2357:011e` | Slower but enough, tiny, used by the most people here |
+| **TP-Link Archer T2U v3** (AC600) | `2357:011f` | Slower but enough, same chip as the T2U Nano |
 
-All four are for CarPlay and Android Auto alike. **Buy exactly one of these names.** Plug it into the car's USB
+All five are for CarPlay and Android Auto alike. **Buy exactly one of these names.** Plug it into the car's USB
 port and leave it there; the plug-in brings its own driver.
 
 ### ❌ These don't
 
 | Adapter | Why |
 |---|---|
-| TP-Link Archer **T2U v3**, **T2U**, **T2U Plus**, **T3U Plus** and other names that look alike | Another USB ID, not recognised. The T2U v3 (`2357:011f`) is [being worked on](../../pull/242) |
+| TP-Link Archer **T2U**, **T2U Plus**, **T3U Plus** and other names that look alike | Another USB ID, not recognised |
 | TP-Link **TX10UB Nano** | Another chip (RTL8851BU), no driver |
 | TP-Link **Archer T600UB Nano** | Another chip (RTL8821CU), no driver |
 | TP-Link **TL-WN823N** | Another chip (RTL8192EU). [Being tried](../../pull/237), in no release |
@@ -111,7 +112,7 @@ port and leave it there; the plug-in brings its own driver.
 | Carlinkit, Ottocast, Keetec and other **"wireless CarPlay" boxes** | CarPlay can't work through them on an NBT. Some work for Android Auto ([which](docs/WIRELESS.md#wired-to-wireless-adapters)) |
 
 **Not sure what you have?** Plug it into a Windows PC: Device Manager → the adapter → Properties → Details → **Hardware
-Ids**. It has to show one of the four IDs above, for example `USB\VID_2357&PID_012D`. The name on the box isn't enough:
+Ids**. It has to show one of the five IDs above, for example `USB\VID_2357&PID_012D`. The name on the box isn't enough:
 makers change the chip inside without changing the name.
 
 **No adapter at all?** The NBT's own Wi-Fi is used by itself when no stick is plugged in. It needs the car's Wi-Fi antenna,
